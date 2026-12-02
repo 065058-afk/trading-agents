@@ -214,3 +214,15 @@
 {"fold": 2, "ic": 0.012474679924089047, "hit_rate": 0.5227860696517413, "train_rows": 66781, "test_rows": 15075, "signal_sign": 1, "model": "lightgbm_signal_20261104T151051193068Z.joblib"}
 {"fold": 3, "ic": 0.007119805490644378, "hit_rate": 0.5407702523240372, "train_rows": 81856, "test_rows": 15060, "signal_sign": 1, "model": "lightgbm_signal_20261104T151051193068Z.joblib"}
 {"event": "signal_sign_selected", "signal_sign": 1, "model": "lightgbm_signal_20261104T151051193068Z.joblib"}
+{"fold": 1, "ic": 0.009213328204906304, "hit_rate": 0.5502409297052154, "train_rows": 46302, "test_rows": 14112, "signal_sign": 1, "model": "lightgbm_signal_20261202T152540626686Z.joblib"}
+{"fold": 2, "ic": 0.0149725198098266, "hit_rate": 0.5487973458667403, "train_rows": 60414, "test_rows": 14468, "signal_sign": 1, "model": "lightgbm_signal_20261202T152540626686Z.joblib"}
+{"fold": 3, "ic": 0.036813922112320686, "hit_rate": 0.5430652101952995, "train_rows": 74877, "test_rows": 15105, "signal_sign": 1, "model": "lightgbm_signal_20261202T152540626686Z.joblib"}
+{"event": "signal_sign_selected", "signal_sign": 1, "model": "lightgbm_signal_20261202T152540626686Z.joblib"}
+{"fold": 1, "ic": 0.03919982414850048, "hit_rate": 0.5562641723356009, "train_rows": 45228, "test_rows": 14112, "signal_sign": 1, "model": "lightgbm_signal_20261202T152749471380Z.joblib"}
+{"fold": 2, "ic": 0.018523726365695718, "hit_rate": 0.5476647034652787, "train_rows": 59340, "test_rows": 14602, "signal_sign": 1, "model": "lightgbm_signal_20261202T152749471380Z.joblib"}
+{"fold": 3, "ic": 0.0031553573861219605, "hit_rate": 0.5489572989076464, "train_rows": 73937, "test_rows": 15105, "signal_sign": 1, "model": "lightgbm_signal_20261202T152749471380Z.joblib"}
+{"event": "signal_sign_selected", "signal_sign": 1, "model": "lightgbm_signal_20261202T152749471380Z.joblib"}
+{"fold": 1, "ic": 0.027737126174349345, "hit_rate": 0.5434523809523809, "train_rows": 51871, "test_rows": 15120, "signal_sign": 1, "model": "lightgbm_signal_20261202T152953215433Z.joblib"}
+{"fold": 2, "ic": 0.004157954265049903, "hit_rate": 0.5216931216931217, "train_rows": 66991, "test_rows": 15120, "signal_sign": 1, "model": "lightgbm_signal_20261202T152953215433Z.joblib"}
+{"fold": 3, "ic": 0.012221983311465389, "hit_rate": 0.5385633896060907, "train_rows": 82111, "test_rows": 15105, "signal_sign": 1, "model": "lightgbm_signal_20261202T152953215433Z.joblib"}
+{"event": "signal_sign_selected", "signal_sign": 1, "model": "lightgbm_signal_20261202T152953215433Z.joblib"}
