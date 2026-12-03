@@ -1,5 +1,5 @@
 {
-  "peak_equity": 100796.2,
+  "peak_equity": 101350.13,
   "runs": {
     "2026-10-13": {
       "daily_order_cap": {
@@ -304,6 +304,20 @@
       },
       "order_count": 10,
       "slot": "am",
+      "status": "completed"
+    },
+    "2026-12-03:pm": {
+      "date": "2026-12-03",
+      "drawdown_breaker": false,
+      "equity": 101350.13,
+      "mode": "live",
+      "order_cap": {
+        "applied": "normal",
+        "held_positions": 13,
+        "limit": 10
+      },
+      "order_count": 8,
+      "slot": "pm",
       "status": "completed"
     }
   }
